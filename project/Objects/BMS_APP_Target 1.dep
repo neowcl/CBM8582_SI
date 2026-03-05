@@ -1,0 +1,1732 @@
+Dependencies for Project 'BMS_APP', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 6150000::V6.15::ARMCLANG
+F (..\APP\src\AdvancedChargeAlgorithm.c)(0x69829E9A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/advancedchargealgorithm.o -MD)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (D:\keil5\ARM\ARMCLANG\include\math.h)(0x5F36D0A0)
+F (..\APP\src\afe_cvt.c)(0x69A7CE6B)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/afe_cvt.o -MD)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\afetimer.c)(0x69A50432)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/afetimer.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\Calc_Attf.c)(0x693799BC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/calc_attf.o -MD)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\cbm8580m_int.c)(0x69A5485F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/cbm8580m_int.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (..\APP\inc\comm_protocol.h)(0x693799BC)
+F (..\APP\src\comm_protocol.c)(0x69A54B9F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/comm_protocol.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (D:\keil5\ARM\ARMCLANG\include\stdlib.h)(0x5F36D0AE)
+I (..\APP\inc\comm_protocol.h)(0x693799BC)
+F (..\APP\src\data_flash_value.c)(0x69A55714)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/data_flash_value.o -MD)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\dataflash.c)(0x69A54E1A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/dataflash.o -MD)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\datcalc_spl.c)(0x694A5991)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/datcalc_spl.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\hdp.c)(0x69A54CF8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/hdp.o -MD)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\lifetime.c)(0x69A503E0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/lifetime.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\log.c)(0x69A53C19)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/log.o -MD)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+F (..\APP\src\lptm.c)(0x693799BC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/lptm.o -MD)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\main.c)(0x69A68D33)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/main.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\mcu.c)(0x69A7CE60)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/mcu.o -MD)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\mode.c)(0x6965B788)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/mode.o -MD)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\modules_sha1.c)(0x693799BC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/modules_sha1.o -MD)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\APP\inc\modules_sha1.h)(0x693799BC)
+F (..\APP\src\oscm.c)(0x693799BC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/oscm.o -MD)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\Power_Modes.c)(0x69A69AC0)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/power_modes.o -MD)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\protect.c)(0x6960C730)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/protect.o -MD)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\ra_value.c)(0x69A551F1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/ra_value.o -MD)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+F (..\APP\src\ram.c)(0x693799BC)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/ram.o -MD)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\rtc.c)(0x69A54855)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/rtc.o -MD)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\SBS_Commands.c)(0x695F6599)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/sbs_commands.o -MD)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\smbus_protocol.c)(0x69A7E741)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/smbus_protocol.o -MD)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (..\APP\inc\comm_protocol.h)(0x693799BC)
+I (..\APP\inc\modules_sha1.h)(0x693799BC)
+F (..\APP\src\soft_timer.c)(0x693799BE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/soft_timer.o -MD)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (..\APP\src\tim.c)(0x69A54DC4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/tim.o -MD)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+F (..\APP\src\UpFlash.c)(0x696492E2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/upflash.o -MD)
+I (..\APP\inc\main.h)(0x69A7E4ED)
+I (D:\keil5\ARM\ARMCLANG\include\stdio.h)(0x5F36D0B4)
+I (D:\keil5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (..\APP\inc\log.h)(0x69A53C13)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_usart.h)(0x682AC614)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (..\APP\inc\data_flash_value.h)(0x69804115)
+I (..\APP\inc\protect.h)(0x693799BC)
+I (..\APP\inc\Power_Modes.h)(0x693799BC)
+I (..\APP\inc\AdvancedChargeAlgorithm.h)(0x69804978)
+I (..\APP\inc\soft_timer.h)(0x693799BC)
+I (..\APP\inc\SBS_Commands.h)(0x69A50249)
+I (..\APP\inc\mode.h)(0x696491E7)
+I (..\APP\inc\ram.h)(0x6966FB9E)
+I (..\APP\inc\hdp.h)(0x69A54AEC)
+I (..\APP\inc\afe_cvt.h)(0x693799BC)
+I (..\APP\inc\definefile.h)(0x6959D436)
+I (..\APP\inc\lifetime.h)(0x69A503DB)
+I (..\APP\inc\mcu.h)(0x693799BC)
+I (..\APP\inc\smbus_protocol.h)(0x69804943)
+I (..\APP\inc\afetimer.h)(0x69A52FC3)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+I (..\APP\inc\lptm.h)(0x69A694C5)
+I (..\APP\inc\tim.h)(0x69A52FD8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_tim.h)(0x682D4702)
+I (..\APP\inc\dataflash.h)(0x69A5523D)
+I (..\APP\inc\datcalc_spl.h)(0x693799BC)
+I (..\APP\inc\Calc_Attf.h)(0x693799BC)
+I (..\APP\inc\rtc.h)(0x69A54845)
+I (..\APP\inc\oscm.h)(0x693799BC)
+I (..\APP\inc\cbm8580m_int.h)(0x6965A324)
+I (..\APP\inc\UpFlash.h)(0x69A55258)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_vadc.h)(0x698BD550)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cc.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_int.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gcr.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_rcc.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_gpio.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_cddrv.h)(0x698BD3C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_dtdrv.h)(0x682AD5B4)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_wkcp.h)(0x682AD5B2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_hdp.h)(0x682AD59E)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_pmu.h)(0x682AD5C8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_fwdt.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_exti.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_misc.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_lptim.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_pmu.h)(0x698934FC)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_syscfg.h)(0x682AA510)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_sha.h)(0x6826E738)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility_sec.h)(0x64E55D04)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc\utility.h)(0x680EFD24)
+I (..\APP\inc\ra_value.h)(0x693799BC)
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\src\cbm8582_afe.lib)(0x698BD500)()
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\src\cbm8582_afe_transimit.c)(0x697B4A6C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/cbm8582_afe_transimit.o -MD)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582_afe_transimit.h)(0x682AD5C8)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_spi.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\src\cbm8582m.lib)(0x697B244A)()
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\src\cbm8582m_gpio.c)(0x682ADD08)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/cbm8582m_gpio.o -MD)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_gpio.h)(0x6826E6F2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\src\cbm8582m_i2c.c)(0x6899CD52)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/cbm8582m_i2c.o -MD)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_i2c.h)(0x6899CD42)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+F (RTE\Device\CBM8582\startup_cbm8582m.s)(0x697B529A)(--cpu Cortex-M0+ -g --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-IC:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IC:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc-IC:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\inc--pd "__UVISION_VERSION SETA 533"--pd "_RTE_ SETA 1"--pd "_RTE_ SETA 1"--list .\listings\startup_cbm8582m.lst--xref -o .\objects\startup_cbm8582m.o--depend .\objects\startup_cbm8582m.d)
+F (RTE\Device\CBM8582\system_cbm8582m.c)(0x697B4A34)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -O1 -ffunction-sections -Weverything -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../APP/inc-I./RTE/_Target_1-IC:/Users/12267/AppData/Local/Arm/Packs/ARM/CMSIS/5.8.0/CMSIS/Core/Include-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM8582_DFP/1.0.6/Device/Driver/inc-IC:/Users/12267/AppData/Local/Arm/Packs/Chipsea/CBM858x_v2_DFP/1.0.3/Device/Driver/crypto/inc-D__UVISION_VERSION="533" -D_RTE_ -D_RTE_ -DRELEASE_MODE-o ./objects/system_cbm8582m.o -MD)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_system.h)(0x6826E700)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m.h)(0x697B24A6)
+I (D:\keil5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\core_cm0plus.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_version.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_compiler.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include\cmsis_armclang.h)(0x60D3E8E2)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_rcu.h)(0x6826E72A)
+I (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM8582_DFP\1.0.6\Device\Driver\inc\cbm8582m_flash.h)(0x682ACC7C)
+F (C:\Users\12267\AppData\Local\Arm\Packs\Chipsea\CBM858x_v2_DFP\1.0.3\Device\Driver\crypto\src\crypto.lib)(0x680F263C)()
